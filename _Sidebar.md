@@ -1,4 +1,4 @@
-- [Home](https://github.comHOT-House-of-tomorrow/house-of-tomorrow-client-onlyRelease/wiki)
+- [Home](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-client-onlyRelease/wiki)
   - [Team](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-client-onlyRelease/wiki/Team)
   - [Team Rules](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-client-onlyRelease/wiki/Team-rules)
 - Document
